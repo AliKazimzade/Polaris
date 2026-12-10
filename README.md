@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Polaris Event Registration API
 
@@ -161,3 +162,7 @@ Keşləmə - Tez-tez tələb olunan tədbir məlumatlarını keşləyərək data
 Və ya gələn sorğuları bir-neçə server arasında bölüşdürə bilərik
 
 Bu dəyişikliklər sistemin yükünü bölüşdürməyə, performansı artırmağa və yüksək trafik zamanı etibarlılığı qorumağa kömək edə bilər
+=======
+# Polaris
+Polaris Academy proqramı üzrə seçim prosesinin ilkin mərhələsinin texniki tapşırığı
+>>>>>>> 57f8f98b5fd7c091f520df73ea9cdbd9154e3aeb
