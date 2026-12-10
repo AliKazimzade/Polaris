@@ -31,7 +31,7 @@ The API uses SQLite to store event and registration data persistently.
 ### 1. Clone the repository
 
 ```bash
-git clone 
+git clone https://github.com/AliKazimzade/Polaris.git
 ```
 
 ### 2. Navigate to the project folder
